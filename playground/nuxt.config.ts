@@ -6,7 +6,6 @@ const ngrokUrl = 'https://example.ngrok.app';
 export default defineNuxtConfig({
   modules: [
     srcModule,
-    '@pinia/nuxt', // Added to show in devtools
     '@laioutr-app/shopify',
     '@laioutr-core/frontend-core',
     '@laioutr-core/orchestr',
